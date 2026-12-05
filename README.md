@@ -1,8 +1,8 @@
-# Ajzz Relights — iOS & iPadOS Web App (PWA)
+# Ajzz Relights — iOS, iPadOS & Android
 
 > **Light it up. Face stays yours.**
 
-Ajzz Relights is a Progressive Web App (PWA) designed for **iPhone (iOS)** and **iPad (iPadOS)** — no Mac, no App Store, and no developer account required.
+Ajzz Relights is available both as a Progressive Web App (PWA) for **iPhone (iOS)**, **iPad (iPadOS)**, and any browser, and as a native **Android APK** (with built-in on-device ML Kit face detection and gallery saving).
 
 ---
 
@@ -14,6 +14,14 @@ Ajzz Relights is a Progressive Web App (PWA) designed for **iPhone (iOS)** and *
 4. Launch **Relights** from your Home Screen. It runs full-screen like a native app and caches offline via its service worker (`sw.js`).
 
 > **Note for iPadOS:** On wider screens (`>= 760px`), the layout automatically adapts to a two-column split view with the photo preview on the left and controls on the right.
+
+---
+
+## Download for Android (APK)
+
+1. Download the latest APK directly: **[AjzzRelights-v1.9.apk](https://github.com/ajzz1234/ajzz-relights/releases/latest/download/AjzzRelights-v1.9.apk)** (or view all downloads on the **[Releases page](https://github.com/ajzz1234/ajzz-relights/releases)**).
+2. Open the downloaded `.apk` file on your Android phone and allow installing from your browser/files app if prompted.
+3. **Compatibility:** Requires **Android 11+ (`arm64-v8a`)** (covers modern 64-bit Android phones). On older or 32-bit Android devices, you can open **[https://ajzz1234.github.io/ajzz-relights/](https://ajzz1234.github.io/ajzz-relights/)** in Chrome and tap **Add to Home screen**.
 
 ---
 
